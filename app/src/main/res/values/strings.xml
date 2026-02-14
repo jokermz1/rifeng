@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">login</string>
+    <string name="frequencia_e_participacao_texto_completo">
+        1. A falta de assiduidade determina a perda de frequência no módulo ou disciplina a que o estudante obtenha, com ou sem justificação, mais de trinta por cento (30%) de faltas às aulas leccionadas nesse módulo ou disciplina e a outras actividades académicas, para os cursos presenciais.\n\n
+        2. O número anterior não se aplica para os cursos ministrados no ensino à distância e na Faculdade de Ciências de Saúde.\n\n
+        3. Para os Cursos de Mestrado e de Doutoramento a falta de assiduidade determina a perda do módulo quando se falte a mais de trinta por cento (30%) das Sessões Presenciais e das Sessões Virtuais ministradas na Plataforma Moodle ou equivalente.\n\n
+        4. Os módulos (disciplinas), no âmbito dos Mestrados e Doutoramentos têm a duração de 8 Sessões Presenciais e 8 Sessões Virtuais (num total de 30 Horas de Contacto).
+    </string>
+</resources>
